@@ -252,7 +252,7 @@
     "webpack": "^5.88.2",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^5.2.5",
-    "yeoman-generator": "^8.2.2",
+    "yeoman-generator": "^10.0.0",
     "yo": "^7.0.1"
   },
   "peerDependencies": {
